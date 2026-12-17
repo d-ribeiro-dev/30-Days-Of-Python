@@ -37,7 +37,7 @@ Esses assuntos devem ser retomados com novos exemplos e pequenos códigos, para 
 
 ## 3. Dia 4 — Strings
 
-Continuei os exercícios oficiais do arquivo [04_strings.md](../04_strings.md).
+Continuei os exercícios oficiais do arquivo [04_strings.md](../../04_Day_Strings/04_strings.md).
 
 Nesta sessão, concluí os exercícios 11 a 14:
 

@@ -99,11 +99,13 @@ Aqui você poderá acompanhar cada etapa do desafio e conhecer um pouco do que a
 
 <blockquote>
 
-### 🚀 [Comece pelo Dia 1](01_Day_Introduction/)
+### 🚀 [Comece pelo Dia 1](minha_jornada/dia_01_introducao/README.md)
 
 Entre na primeira etapa e acompanhe o início da jornada.
 
 </blockquote>
+
+[Minha jornada — índice de estudos](minha_jornada/README.md)
 
 ### 📓 Diário de Soluções
 
