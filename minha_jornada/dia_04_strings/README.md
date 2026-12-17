@@ -2,17 +2,12 @@
 
 **Status:** em estudo — retomada de 17/12/2026.
 
-O dia do desafio é dividido em blocos temáticos, de acordo com a dificuldade. Não há obrigação de concluir todos em uma sessão.
+O dia do desafio pode ocupar várias sessões reais. Cada sessão recebe uma letra em ordem cronológica, sem criar um arquivo por assunto.
 
-| Bloco | Assunto | Situação |
-| --- | --- | --- |
-| [04a](04a_concatenacao.py) | Concatenação, variáveis, len() — 01–05 | Praticado |
-| [04b](04b_formatacao.py) | Maiúsculas, minúsculas e capitalização — 06–08 | Praticado |
-| [04c](04c_indices_e_fatiamento.py) | Índices e fatiamento — 09 e exercícios posteriores | Em estudo |
-| [04d](04d_busca_e_substituicao.py) | Busca e substituição — 10–12 e exercícios posteriores | Em estudo |
-| 04e | Divisão e junção | A reforçar |
-| 04f | Verificação de strings | A reforçar |
-| 04g | Escapes e formatação de saída | Pendente na retomada |
+| Sessão | Data | Conteúdo | Situação |
+| --- | --- | --- | --- |
+| [04a](04a.py) | 17/12/2026 | Exercícios 01–12: concatenação, comprimento, formatação, fatiamento, busca e substituição | Praticado |
+| 04b | Próxima sessão | Revisão e retomada a partir do exercício 13, conforme compreensão | Pendente |
 
 ## Histórico e revisão
 

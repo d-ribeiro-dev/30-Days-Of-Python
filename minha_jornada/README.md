@@ -13,7 +13,7 @@ Exercícios, anotações, dúvidas e revisões do desafio [30 Days of Python](ht
 
 ## Como estudo
 
-- Um dia do curso pode ocupar várias sessões reais; módulos mais extensos são divididos em partes a, b, c etc.
+- Um dia do curso pode ocupar várias sessões reais; módulos mais extensos são divididos em sessões cronológicas a, b, c etc., reunindo todos os assuntos estudados naquela sessão.
 - Ciclos de dois dias de conteúdo e um de revisão, com exercícios complementares e retorno aos conceitos difíceis.
 - Registro de tentativas, correções e pontos de retomada. Exercício resolvido não significa domínio consolidado.
 - VS Code e Python. As soluções escritas durante o estudo ficam aqui; não preencher exercícios pendentes automaticamente.
